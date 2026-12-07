@@ -1,0 +1,22 @@
+{
+  "model_path": "/mnt/shared-storage-user/wenfarong/cv_sjtu/sd15",
+  "input_root": "data/pacs/photo",
+  "output_root": "data/pacs_sd15",
+  "size": 512,
+  "strengths": [
+    0.25,
+    0.45,
+    0.65
+  ],
+  "steps": 30,
+  "guidance": 7.5,
+  "prompt": "a pencil sketch drawing, black and white line art, clean white background",
+  "negative_prompt": "photo, photograph, colorful, realistic, watermark, text, signature, blurry, low quality, deformed, extra limbs",
+  "seed_strategy": "per-image",
+  "base_seed": 42,
+  "limit": 0,
+  "overwrite": false,
+  "device": "auto",
+  "dtype": "auto",
+  "log_every": 50
+}

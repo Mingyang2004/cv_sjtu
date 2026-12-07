@@ -1,0 +1,54 @@
+2026-12-07 13:04:20 | INFO    | ---- i2i run started 2026-12-07T13:04:20 ----
+2026-12-07 13:04:20 | INFO    | config snapshot: data/pacs_sd15/config.json
+2026-12-07 13:04:20 | INFO    | input data/pacs/photo | 1670 images | strengths 0.25,0.45,0.65 | steps 30 | guidance 7.5 | seeds per-image (base 42)
+2026-12-07 13:04:20 | ERROR   | i2i generation aborted
+Traceback (most recent call last):
+  File "/mnt/shared-storage-user/wenfarong/cv_sjtu/src/cv_sjtu/i2i.py", line 201, in main
+    run(cfg, out_root, logger)
+  File "/mnt/shared-storage-user/wenfarong/cv_sjtu/src/cv_sjtu/i2i.py", line 232, in run
+    pipe = StableDiffusionImg2ImgPipeline.from_pretrained(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/shared-storage-user/wenfarong/cv_sjtu/.venv/lib/python3.12/site-packages/huggingface_hub/utils/_validators.py", line 89, in _inner_fn
+    return fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/mnt/shared-storage-user/wenfarong/cv_sjtu/.venv/lib/python3.12/site-packages/diffusers/pipelines/pipeline_utils.py", line 848, in from_pretrained
+    raise ValueError(
+ValueError: The provided pretrained_model_name_or_path "s3://pjlab-shared-public/public-models/AI-ModelScope/stable-diffusion-v1-5" is neither a valid local path nor a valid repo id. Please check the parameter.
+2026-12-07 13:27:46 | INFO    | ---- i2i run started 2026-12-07T13:27:46 ----
+2026-12-07 13:27:46 | INFO    | config snapshot: data/pacs_sd15/config.json
+2026-12-07 13:27:46 | INFO    | input data/pacs/photo | 1670 images | strengths 0.25,0.45,0.65 | steps 30 | guidance 7.5 | seeds per-image (base 42)
+2026-12-07 13:27:55 | INFO    | pipeline ready | device cuda | dtype torch.float16 | batch size 1
+2026-12-07 13:28:57 | INFO    | progress 150/5010 | done 150 | skipped 0 | failed 0
+2026-12-07 13:29:54 | INFO    | progress 300/5010 | done 300 | skipped 0 | failed 0
+2026-12-07 13:30:51 | INFO    | progress 450/5010 | done 450 | skipped 0 | failed 0
+2026-12-07 13:31:49 | INFO    | progress 600/5010 | done 600 | skipped 0 | failed 0
+2026-12-07 13:32:47 | INFO    | progress 750/5010 | done 750 | skipped 0 | failed 0
+2026-12-07 13:33:46 | INFO    | progress 900/5010 | done 900 | skipped 0 | failed 0
+2026-12-07 13:34:43 | INFO    | progress 1050/5010 | done 1050 | skipped 0 | failed 0
+2026-12-07 13:35:41 | INFO    | progress 1200/5010 | done 1200 | skipped 0 | failed 0
+2026-12-07 13:36:37 | INFO    | progress 1350/5010 | done 1350 | skipped 0 | failed 0
+2026-12-07 13:37:34 | INFO    | progress 1500/5010 | done 1500 | skipped 0 | failed 0
+2026-12-07 13:38:32 | INFO    | progress 1650/5010 | done 1650 | skipped 0 | failed 0
+2026-12-07 13:39:28 | INFO    | progress 1800/5010 | done 1800 | skipped 0 | failed 0
+2026-12-07 13:40:24 | INFO    | progress 1950/5010 | done 1950 | skipped 0 | failed 0
+2026-12-07 13:41:21 | INFO    | progress 2100/5010 | done 2100 | skipped 0 | failed 0
+2026-12-07 13:42:18 | INFO    | progress 2250/5010 | done 2250 | skipped 0 | failed 0
+2026-12-07 13:43:16 | INFO    | progress 2400/5010 | done 2400 | skipped 0 | failed 0
+2026-12-07 13:44:16 | INFO    | progress 2550/5010 | done 2550 | skipped 0 | failed 0
+2026-12-07 13:45:16 | INFO    | progress 2700/5010 | done 2700 | skipped 0 | failed 0
+2026-12-07 13:46:16 | INFO    | progress 2850/5010 | done 2850 | skipped 0 | failed 0
+2026-12-07 13:47:15 | INFO    | progress 3000/5010 | done 3000 | skipped 0 | failed 0
+2026-12-07 13:48:13 | INFO    | progress 3150/5010 | done 3150 | skipped 0 | failed 0
+2026-12-07 13:49:13 | INFO    | progress 3300/5010 | done 3300 | skipped 0 | failed 0
+2026-12-07 13:50:12 | INFO    | progress 3450/5010 | done 3450 | skipped 0 | failed 0
+2026-12-07 13:51:13 | INFO    | progress 3600/5010 | done 3600 | skipped 0 | failed 0
+2026-12-07 13:52:13 | INFO    | progress 3750/5010 | done 3750 | skipped 0 | failed 0
+2026-12-07 13:53:17 | INFO    | progress 3900/5010 | done 3900 | skipped 0 | failed 0
+2026-12-07 13:54:18 | INFO    | progress 4050/5010 | done 4050 | skipped 0 | failed 0
+2026-12-07 13:55:19 | INFO    | progress 4200/5010 | done 4200 | skipped 0 | failed 0
+2026-12-07 13:56:20 | INFO    | progress 4350/5010 | done 4350 | skipped 0 | failed 0
+2026-12-07 13:57:22 | INFO    | progress 4500/5010 | done 4500 | skipped 0 | failed 0
+2026-12-07 13:58:23 | INFO    | progress 4650/5010 | done 4650 | skipped 0 | failed 0
+2026-12-07 13:59:23 | INFO    | progress 4800/5010 | done 4800 | skipped 0 | failed 0
+2026-12-07 14:00:25 | INFO    | progress 4950/5010 | done 4950 | skipped 0 | failed 0
+2026-12-07 14:00:49 | INFO    | done in 33m03s | outputs 5010/5010 | skipped 0 | failed 0
