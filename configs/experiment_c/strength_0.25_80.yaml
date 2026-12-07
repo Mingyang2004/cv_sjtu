@@ -1,0 +1,33 @@
+# 实验 C：photo -> sketch，SD img2img 生成数据混入训练集
+# strength=0.25，gen_ratio=0.8（训练集 80% 为生成图，其余为真实 photo，总量不变；val 纯真实 photo，sketch 只记录不选模型）
+data:
+  dataset: pacs
+  root: data/pacs
+  image_size: 224
+  num_workers: 4
+  val_fraction: 0.1
+  pacs_domains: photo
+  pacs_holdout: sketch
+  hflip: 0.5
+  random_resized_crop: true
+  gen_root: data/pacs_sd15/strength_0.25
+  gen_ratio: 0.8
+model:
+  arch: resnet18
+  pretrained: true
+  weights_path: res18/resnet18-f37072fd.pth
+  dropout: 0.0
+optim:
+  optimizer: sgd
+  lr: 0.01
+  backbone_lr_mult: 0.1
+  momentum: 0.9
+  weight_decay: 0.0005
+  scheduler: cosine
+  warmup_epochs: 1
+train:
+  epochs: 30
+  batch_size: 64
+  amp: true
+  seed: 42
+  output_dir: runs/pacs_photo2_sketch_C/strength_0.25/80

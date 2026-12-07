@@ -1,0 +1,48 @@
+[project]
+name = "cv-sjtu"
+version = "0.1.0"
+description = "Fine-tuning framework for an ImageNet-pretrained ResNet-18 on torchvision datasets"
+requires-python = ">=3.12"
+dependencies = [
+    "torch>=2.2",
+    "torchvision>=0.17",
+    "numpy>=1.26",
+    "tqdm>=4.66",
+    "pyyaml>=6.0",
+    "tensorboard>=2.16",
+    "pyarrow>=14.0",
+    # SD1.5 img2img pipeline (cv-i2i); weights are loaded from a local folder.
+    "diffusers>=0.31",
+    "transformers>=4.46",
+    "accelerate>=1.0",
+    "safetensors>=0.4",
+]
+
+[dependency-groups]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+cv-train = "cv_sjtu.train:main"
+cv-eval = "cv_sjtu.evaluate:main"
+cv-prepare-pacs = "cv_sjtu.pacs:prepare_main"
+cv-i2i = "cv_sjtu.i2i:main"
+
+[build-system]
+requires = ["uv_build>=0.13.7,<0.14.0"]
+build-backend = "uv_build"
+
+# This machine has no GPU, so torch is pinned to the CPU-only wheel index.
+# To train on CUDA later, change both URLs below to
+# https://download.pytorch.org/whl/cu128 (or drop this block to get the
+# default PyPI wheels, which bundle CUDA).
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cu128"
+explicit = true
+
+[tool.uv.sources]
+torch = { index = "pytorch-cpu" }
+torchvision = { index = "pytorch-cpu" }
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

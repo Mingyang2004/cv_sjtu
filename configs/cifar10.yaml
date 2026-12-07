@@ -1,0 +1,32 @@
+data:
+  dataset: cifar10
+  root: data
+  download: true
+  image_size: 224          # ImageNet-pretrained weights expect ImageNet-scale inputs
+  num_workers: 4
+  hflip: 0.5
+  random_resized_crop: true
+
+model:
+  arch: resnet18
+  pretrained: true
+  dropout: 0.0
+  freeze_backbone: false
+  freeze_epochs: 0
+
+optim:
+  optimizer: sgd
+  lr: 0.01
+  backbone_lr_mult: 0.1    # gentler LR on the pretrained backbone
+  momentum: 0.9
+  weight_decay: 5.0e-4
+  label_smoothing: 0.0
+  scheduler: cosine
+  warmup_epochs: 1
+
+train:
+  epochs: 30
+  batch_size: 64
+  amp: true
+  seed: 42
+  output_dir: runs/cifar10

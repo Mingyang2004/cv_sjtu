@@ -1,0 +1,28 @@
+# SD v1.5 img2img 批量生成的超参数。优先级：I2IConfig 默认值 < 本文件 < 命令行参数。
+# 用法：uv run cv-i2i --config configs/i2i.yaml [--guidance 5 ...]
+# 每次运行的实际快照存在 <output_root>/config.json。
+
+# 本地 SD1.5 权重目录（diffusers 布局：model_index.json + unet/ + vae/ + text_encoder/
+# + tokenizer/ + scheduler/）。改成你自己的本地路径，运行时完全不联网。
+model_path: sd15
+
+input_root: data/pacs/photo   # 递归扫描图片
+output_root: data/pacs_sd15   # 每个 strength 一个子目录，镜像输入目录结构
+
+size: 512                     # 短边缩放后中心裁剪到 size*size
+strengths: [0.25, 0.45, 0.65] # denoising strength，每张图每个值出一张
+steps: 30                     # num_inference_steps
+guidance: 7.5                 # CFG scale；batch size 固定为 1
+
+prompt: "a pencil sketch drawing, black and white line art, clean white background"
+negative_prompt: "photo, photograph, colorful, realistic, watermark, text, signature, blurry, low quality, deformed, extra limbs"
+
+# 种子策略：fixed（所有图同一种子）| per-image（按路径确定性派生，默认，可复现，
+# 同一图的多个 strength 共用种子方便对比）| random（每次随机，种子记在 manifest.csv）
+seed_strategy: per-image
+base_seed: 42
+
+limit: 0        # >0 时只跑前 N 张（冒烟测试用）
+overwrite: false # true 时重生成已存在的输出；默认跳过，被杀后重跑即续跑
+device: auto    # auto | cuda | cuda:0 | cpu
+dtype: auto     # fp16 on cuda / fp32 on cpu

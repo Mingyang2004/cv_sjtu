@@ -1,0 +1,31 @@
+data:
+  dataset: flowers102
+  root: data
+  download: true
+  image_size: 224
+  num_workers: 4
+  hflip: 0.5
+  random_resized_crop: true
+  randaugment: true        # 1020 training images: stronger augmentation helps
+
+model:
+  arch: resnet18
+  pretrained: true
+  dropout: 0.2
+  freeze_epochs: 5         # linear-probe warmup, then fine-tune everything
+
+optim:
+  optimizer: sgd
+  lr: 0.01
+  backbone_lr_mult: 0.1
+  weight_decay: 5.0e-4
+  label_smoothing: 0.1
+  scheduler: cosine
+  warmup_epochs: 1
+
+train:
+  epochs: 50
+  batch_size: 32
+  amp: true
+  seed: 42
+  output_dir: runs/flowers102

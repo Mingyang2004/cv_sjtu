@@ -1,0 +1,36 @@
+# PACS single-source domain adaptation: train on photo, test on the held-out sketch domain.
+# `val_fraction` of the source domain is held out for model selection, so the
+# sketch accuracy reported as `test_*` is never used to pick the checkpoint.
+data:
+  dataset: pacs
+  root: data/pacs
+  image_size: 224
+  num_workers: 4
+  val_fraction: 0.1
+  pacs_domains: photo
+  pacs_holdout: sketch
+  hflip: 0.5
+  random_resized_crop: true
+
+model:
+  arch: resnet18
+  pretrained: true
+  # 本地预训练权重：设置后不再联网下载，优先于 pretrained。
+  weights_path: res18/resnet18-f37072fd.pth
+  dropout: 0.0
+
+optim:
+  optimizer: sgd
+  lr: 0.01
+  backbone_lr_mult: 0.1
+  momentum: 0.9
+  weight_decay: 5.0e-4
+  scheduler: cosine
+  warmup_epochs: 1
+
+train:
+  epochs: 30
+  batch_size: 64
+  amp: true
+  seed: 42
+  output_dir: runs/pacs_photo2sketch_A

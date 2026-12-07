@@ -1,0 +1,13 @@
+# Python / uv
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# 大文件产物（不进仓库，README 里有获取方式）
+data/
+runs/
+sd15/
+res18/
+*.pt
+*.parquet
