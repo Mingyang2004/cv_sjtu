@@ -1,0 +1,55 @@
+data:
+  dataset: cifar10
+  root: data
+  download: true
+  image_size: 64
+  val_fraction: 0.1
+  num_workers: 2
+  pin_memory: true
+  persistent_workers: true
+  hflip: 0.5
+  random_resized_crop: true
+  randaugment: false
+  randaugment_magnitude: 9
+  mean:
+  - 0.485
+  - 0.456
+  - 0.406
+  std:
+  - 0.229
+  - 0.224
+  - 0.225
+model:
+  arch: resnet18
+  pretrained: true
+  num_classes: null
+  dropout: 0.0
+  freeze_backbone: false
+  freeze_epochs: 0
+optim:
+  optimizer: sgd
+  lr: 0.01
+  backbone_lr_mult: 1.0
+  momentum: 0.9
+  weight_decay: 0.0005
+  label_smoothing: 0.0
+  scheduler: cosine
+  warmup_epochs: 0
+  step_size: 30
+  gamma: 0.1
+  grad_clip: 0.0
+train:
+  epochs: 1
+  batch_size: 32
+  amp: true
+  channels_last: false
+  seed: 42
+  device: auto
+  output_dir: runs/smoke
+  log_interval: 5
+  eval_interval: 1
+  save_last: true
+  resume: ''
+  max_train_batches: 20
+  max_eval_batches: 10
+  tensorboard: false
