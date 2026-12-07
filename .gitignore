@@ -4,10 +4,9 @@ __pycache__/
 *.py[cod]
 .pytest_cache/
 
-# 大文件产物（不进仓库，README 里有获取方式）
-data/
-runs/
-sd15/
-res18/
-*.pt
-*.parquet
+# >100MB 的原始大文件：GitHub 单文件 100MB 限制，仓库存的是 *.partNN 分块
+# （clone 后跑 tools/assemble_large_files.sh 重组装，tools/large_files.sha256 校验）
+sd15/unet/diffusion_pytorch_model.safetensors
+sd15/text_encoder/model.safetensors
+sd15/vae/diffusion_pytorch_model.safetensors
+data/pacs.parquet

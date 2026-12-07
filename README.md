@@ -7,11 +7,18 @@ ImageNet 预训练 ResNet-18 的分类训练框架，数据用 PACS（域泛化�
 
 ```bash
 cd cv_sjtu
-uv sync            # 建 .venv，装 CPU 版 torch/torchvision（当前机器无 GPU）
+bash tools/assemble_large_files.sh   # 首次 clone 后必跑：重组装 >100MB 的分块大文件（模型权重、PACS parquet）
+uv sync                              # 建 .venv 并安装依赖（默认就是 CUDA 版 torch/torchvision，cu128 索引）
 ```
 
-切到有 GPU 的机器时，把 `pyproject.toml` 里两处 URL 改成
-`https://download.pytorch.org/whl/cu128`（或删掉整个 `[tool.uv.sources]` + index 块），再 `uv sync`。
+默认配置面向有 GPU 的机器（torch/torchvision 走 `download.pytorch.org/whl/cu128`），
+`uv sync` 完即可直接 CUDA 训练，无需任何切换。只有 CPU 的机器才把 `pyproject.toml`
+里两处 URL 改成 `https://download.pytorch.org/whl/cpu` 再 `uv sync`。
+
+仓库里 `data/`、`runs/`、`sd15/`、`res18/` 都随仓库分发；其中 4 个超过 GitHub
+100MB 单文件限制的文件（`sd15/unet`、`sd15/text_encoder`、`sd15/vae` 的 safetensors
+和 `data/pacs.parquet`）以 `*.partNN` 分块存储，`tools/assemble_large_files.sh`
+重组装并校验 sha256。
 
 ## PACS（默认场景）
 
