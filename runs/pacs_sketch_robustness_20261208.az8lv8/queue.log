@@ -1,0 +1,28 @@
+prepared all 6 arms; verified shared Photo split, matched real samples and quotas
+2026-12-08T17:33:08+08:00 starting A seed=42
+runs/pacs_sketch_robustness_20261208.az8lv8/A/seed_42/sketch_eval.json Sketch Top-1 24.1792 Macro-F1 12.0655
+2026-12-08T17:34:16+08:00 starting B seed=42
+runs/pacs_sketch_robustness_20261208.az8lv8/B/seed_42/sketch_eval.json Sketch Top-1 30.364 Macro-F1 20.2957
+2026-12-08T17:35:27+08:00 starting A seed=43
+runs/pacs_sketch_robustness_20261208.az8lv8/A/seed_43/sketch_eval.json Sketch Top-1 25.8081 Macro-F1 13.3495
+2026-12-08T17:36:32+08:00 starting B seed=43
+runs/pacs_sketch_robustness_20261208.az8lv8/B/seed_43/sketch_eval.json Sketch Top-1 29.295 Macro-F1 19.4201
+2026-12-08T17:37:37+08:00 starting old_C seed=43
+runs/pacs_sketch_robustness_20261208.az8lv8/old_C/seed_43/sketch_eval.json Sketch Top-1 23.5938 Macro-F1 11.2716
+2026-12-08T17:38:42+08:00 starting old_D seed=43
+runs/pacs_sketch_robustness_20261208.az8lv8/old_D/seed_43/sketch_eval.json Sketch Top-1 29.7277 Macro-F1 19.2505
+2026-12-08T17:39:49+08:00 starting class_C seed=43
+runs/pacs_sketch_robustness_20261208.az8lv8/class_C/seed_43/sketch_eval.json Sketch Top-1 29.6259 Macro-F1 15.0664
+2026-12-08T17:40:59+08:00 starting A seed=44
+runs/pacs_sketch_robustness_20261208.az8lv8/A/seed_44/sketch_eval.json Sketch Top-1 26.8516 Macro-F1 13.4025
+2026-12-08T17:42:03+08:00 starting B seed=44
+runs/pacs_sketch_robustness_20261208.az8lv8/B/seed_44/sketch_eval.json Sketch Top-1 28.2769 Macro-F1 15.4696
+2026-12-08T17:43:13+08:00 starting old_C seed=44
+runs/pacs_sketch_robustness_20261208.az8lv8/old_C/seed_44/sketch_eval.json Sketch Top-1 20.7177 Macro-F1 7.264
+2026-12-08T17:44:22+08:00 starting old_D seed=44
+runs/pacs_sketch_robustness_20261208.az8lv8/old_D/seed_44/sketch_eval.json Sketch Top-1 27.3097 Macro-F1 15.8115
+2026-12-08T17:45:32+08:00 starting class_C seed=44
+runs/pacs_sketch_robustness_20261208.az8lv8/class_C/seed_44/sketch_eval.json Sketch Top-1 27.6406 Macro-F1 15.7945
+2026-12-08T17:46:41+08:00 starting style seed=42
+runs/pacs_sketch_robustness_20261208.az8lv8/style/seed_42/sketch_eval.json Sketch Top-1 31.4584 Macro-F1 23.206
+2026-12-08T17:47:51+08:00 all complete

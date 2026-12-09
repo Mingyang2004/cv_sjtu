@@ -1,0 +1,16 @@
+{
+  "architecture": "resnet50",
+  "group": "B_fixed",
+  "training_seed": 43,
+  "data_seed": 42,
+  "augmentation": {
+    "brightness": 0.2,
+    "contrast": 0.2,
+    "saturation": 0.2,
+    "grayscale_p": 0.3
+  },
+  "train_sha256": "de9ed7399444053f09e8a8df960d97b5c490d13c74b14ae8d55c7b5df44d7ac3",
+  "val_sha256": "001216e05d2c7f5dd1375f5ed7f3ef16d1146735deb9289e431d0d8d5b6bf2ee",
+  "synthetic_count": 210,
+  "selection_manifest": "runs/pacs_sketch_robustness_20261208.az8lv8/style_selection.csv"
+}

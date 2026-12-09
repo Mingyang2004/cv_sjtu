@@ -1,0 +1,17 @@
+﻿group,seed,reused,top1_pct,macro_f1_pct,photo_val_top1_pct,best_epoch,train_time,checkpoint
+A,42,0,24.1792,12.0655,100.0,5,1m03s,runs/pacs_sketch_robustness_20261208.az8lv8/A/seed_42/best.pt
+A,43,0,25.8081,13.3495,100.0,4,1m00s,runs/pacs_sketch_robustness_20261208.az8lv8/A/seed_43/best.pt
+A,44,0,26.8516,13.4025,100.0,2,0m59s,runs/pacs_sketch_robustness_20261208.az8lv8/A/seed_44/best.pt
+B,42,0,30.364,20.2957,100.0,9,1m05s,runs/pacs_sketch_robustness_20261208.az8lv8/B/seed_42/best.pt
+B,43,0,29.295,19.4201,100.0,21,0m59s,runs/pacs_sketch_robustness_20261208.az8lv8/B/seed_43/best.pt
+B,44,0,28.2769,15.4696,100.0,24,1m04s,runs/pacs_sketch_robustness_20261208.az8lv8/B/seed_44/best.pt
+old_C,42,1,27.8442,17.3173,99.4012,6,1m05s,runs/pacs_sketch_followup_20261208.cxSuln/matched65_14pct/C/best.pt
+old_C,43,0,23.5938,11.2716,99.4012,5,0m59s,runs/pacs_sketch_robustness_20261208.az8lv8/old_C/seed_43/best.pt
+old_C,44,0,20.7177,7.264,99.4012,4,1m03s,runs/pacs_sketch_robustness_20261208.az8lv8/old_C/seed_44/best.pt
+old_D,42,1,31.8402,25.3027,100.0,10,1m05s,runs/pacs_sketch_followup_20261208.cxSuln/matched65_14pct/D/best.pt
+old_D,43,0,29.7277,19.2505,100.0,4,1m01s,runs/pacs_sketch_robustness_20261208.az8lv8/old_D/seed_43/best.pt
+old_D,44,0,27.3097,15.8115,100.0,6,1m04s,runs/pacs_sketch_robustness_20261208.az8lv8/old_D/seed_44/best.pt
+class_C,42,1,30.9239,18.2407,99.4012,5,1m10s,runs/pacs_sketch_followup_20261208.cxSuln/class65_full/matched_C/best.pt
+class_C,43,0,29.6259,15.0664,100.0,3,1m04s,runs/pacs_sketch_robustness_20261208.az8lv8/class_C/seed_43/best.pt
+class_C,44,0,27.6406,15.7945,100.0,5,1m03s,runs/pacs_sketch_robustness_20261208.az8lv8/class_C/seed_44/best.pt
+style,42,0,31.4584,23.206,100.0,9,1m05s,runs/pacs_sketch_robustness_20261208.az8lv8/style/seed_42/best.pt

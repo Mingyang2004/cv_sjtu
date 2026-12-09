@@ -1,0 +1,17 @@
+{
+  "source_count": 210,
+  "changed_count": 10,
+  "strength_counts": {
+    "0.25": 3,
+    "0.45": 7,
+    "0.65": 200
+  },
+  "changed_per_class": {
+    "dog": 1,
+    "guitar": 6,
+    "horse": 2,
+    "person": 1
+  },
+  "train_sha256": "aadc2a3aebc72b0ca6daa2a4d564dcbad5b1ecdcdf3930bb6cf8274c095539a0",
+  "val_sha256": "001216e05d2c7f5dd1375f5ed7f3ef16d1146735deb9289e431d0d8d5b6bf2ee"
+}

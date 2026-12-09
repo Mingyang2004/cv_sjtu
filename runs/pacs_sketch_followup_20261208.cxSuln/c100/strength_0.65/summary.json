@@ -1,0 +1,11 @@
+{
+  "dataset": "pacs",
+  "arch": "resnet18",
+  "pretrained": true,
+  "num_classes": 7,
+  "epochs_run": 30,
+  "best_top1": 0.9760479041916168,
+  "best_epoch": 3,
+  "total_time": "2m07s",
+  "device": "cuda"
+}

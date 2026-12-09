@@ -1,0 +1,26 @@
+{
+  "candidate_pool": "runs/pacs_sketch_followup_20261208.cxSuln/class65_full/clip/clip_scores.csv",
+  "sampling_seed": 42,
+  "strength": 0.65,
+  "filter": "original label is CLIP top-1 and sketch score minus photo score > 0",
+  "per_class_quotas": {
+    "dog": 24,
+    "elephant": 25,
+    "giraffe": 24,
+    "guitar": 23,
+    "horse": 26,
+    "house": 35,
+    "person": 53
+  },
+  "eligible_per_class": {
+    "dog": 79,
+    "elephant": 53,
+    "giraffe": 77,
+    "guitar": 97,
+    "horse": 92,
+    "house": 126,
+    "person": 133
+  },
+  "random_control_label_agree": 210,
+  "random_control_style_positive": 103
+}

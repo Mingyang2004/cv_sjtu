@@ -1,0 +1,64 @@
+{
+  "A": {
+    "train_sha256": "7776cfda4f5ff85f5980348e9b95d3141d7d6438247b72a1469a8dd48345ff42",
+    "val_sha256": "001216e05d2c7f5dd1375f5ed7f3ef16d1146735deb9289e431d0d8d5b6bf2ee",
+    "synthetic_class_counts": {}
+  },
+  "B": {
+    "train_sha256": "7776cfda4f5ff85f5980348e9b95d3141d7d6438247b72a1469a8dd48345ff42",
+    "val_sha256": "001216e05d2c7f5dd1375f5ed7f3ef16d1146735deb9289e431d0d8d5b6bf2ee",
+    "synthetic_class_counts": {}
+  },
+  "old_C": {
+    "train_sha256": "9938a2e8bb1ea850bd819ee92497ca13170c7fbd7b98f210c8b9dc5bbc908d35",
+    "val_sha256": "001216e05d2c7f5dd1375f5ed7f3ef16d1146735deb9289e431d0d8d5b6bf2ee",
+    "synthetic_class_counts": {
+      "dog": 24,
+      "elephant": 25,
+      "giraffe": 24,
+      "guitar": 23,
+      "horse": 26,
+      "house": 35,
+      "person": 53
+    }
+  },
+  "old_D": {
+    "train_sha256": "b3a25432d4df71e78b5140356ddaf06c9d5f290d9dcb5f3338735867bb92be4b",
+    "val_sha256": "001216e05d2c7f5dd1375f5ed7f3ef16d1146735deb9289e431d0d8d5b6bf2ee",
+    "synthetic_class_counts": {
+      "dog": 24,
+      "elephant": 25,
+      "giraffe": 24,
+      "guitar": 23,
+      "horse": 26,
+      "house": 35,
+      "person": 53
+    }
+  },
+  "class_C": {
+    "train_sha256": "7db6d029b6d0bb2d8c7c7b828b1b2290d6d7c03265b744a7bd5478497c835992",
+    "val_sha256": "001216e05d2c7f5dd1375f5ed7f3ef16d1146735deb9289e431d0d8d5b6bf2ee",
+    "synthetic_class_counts": {
+      "dog": 24,
+      "elephant": 25,
+      "giraffe": 24,
+      "guitar": 23,
+      "horse": 26,
+      "house": 35,
+      "person": 53
+    }
+  },
+  "style": {
+    "train_sha256": "24220b18c7928143a232343acee0c06b640cf326a41b1833596e543b7f62ae54",
+    "val_sha256": "001216e05d2c7f5dd1375f5ed7f3ef16d1146735deb9289e431d0d8d5b6bf2ee",
+    "synthetic_class_counts": {
+      "dog": 24,
+      "elephant": 25,
+      "giraffe": 24,
+      "guitar": 23,
+      "horse": 26,
+      "house": 35,
+      "person": 53
+    }
+  }
+}

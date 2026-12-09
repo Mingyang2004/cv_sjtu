@@ -1,0 +1,5 @@
+﻿dataset,strength,count,clip_label_agree,clip_style_positive,mean_clip_style_score,visual_count,visual_wrong_class,visual_uncertain_class,visual_photo_like
+old_full,0.25,1503,1488,59,-0.04548208611810992,70,0,0,65
+old_full,0.45,1503,1386,156,-0.033150827362191576,70,3,3,54
+old_full,0.65,1503,959,543,-0.009025146345733724,70,25,3,9
+class_prompt_full,0.65,1503,1500,659,-0.005812948176802116,,,,

@@ -1,0 +1,20 @@
+2026-12-08T16:39:11+08:00 c100
+runs/pacs_sketch_followup_20261208.cxSuln/c100/strength_0.45/sketch_eval.json Sketch Top-1 25.7572 Macro-F1 12.1342
+runs/pacs_sketch_followup_20261208.cxSuln/c100/strength_0.65/sketch_eval.json Sketch Top-1 22.2703 Macro-F1 10.2076
+2026-12-08T16:41:37+08:00 matched
+runs/pacs_sketch_followup_20261208.cxSuln/matched65_14pct/C/sketch_eval.json Sketch Top-1 27.8442 Macro-F1 17.3173
+runs/pacs_sketch_followup_20261208.cxSuln/matched65_14pct/D/sketch_eval.json Sketch Top-1 31.8402 Macro-F1 25.3027
+2026-12-08T16:43:59+08:00 prompt_pilot
+Loading pipeline components...:   0%|          | 0/5 [00:00<?, ?it/s]Loading pipeline components...:  40%|████      | 2/5 [00:00<00:00,  5.55it/s]Loading pipeline components...: 100%|██████████| 5/5 [00:00<00:00, 11.42it/s]Loading pipeline components...: 100%|██████████| 5/5 [00:00<00:00, 10.13it/s]
+generation ready 189 NVIDIA RTX A6000
+old 21/189 (14.1s)
+old 42/189 (28.1s)
+old 63/189 (42.1s)
+class 84/189 (56.0s)
+class 105/189 (70.0s)
+class 126/189 (84.1s)
+sparse 147/189 (98.2s)
+sparse 168/189 (112.2s)
+sparse 189/189 (126.3s)
+generation completed 189
+2026-12-08T16:46:09+08:00 queue_finished

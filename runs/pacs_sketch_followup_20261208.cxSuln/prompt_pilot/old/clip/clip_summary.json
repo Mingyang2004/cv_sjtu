@@ -1,0 +1,302 @@
+{
+  "device": "cpu",
+  "weights": "/home/ubuntu/.cache/clip/ViT-B-32.pt",
+  "manifest": "runs/pacs_sketch_followup_20261208.cxSuln/prompt_pilot/old/manifest.csv",
+  "text_prompts": {
+    "semantic": [
+      "an image depicting a dog",
+      "an image depicting an elephant",
+      "an image depicting a giraffe",
+      "an image depicting a guitar",
+      "an image depicting a horse",
+      "an image depicting a house",
+      "an image depicting a person"
+    ],
+    "sketch": [
+      "a sparse black ink outline drawing of a dog on a blank white background",
+      "a sparse black ink outline drawing of an elephant on a blank white background",
+      "a sparse black ink outline drawing of a giraffe on a blank white background",
+      "a sparse black ink outline drawing of a guitar on a blank white background",
+      "a sparse black ink outline drawing of a horse on a blank white background",
+      "a sparse black ink outline drawing of a house on a blank white background",
+      "a sparse black ink outline drawing of a person on a blank white background"
+    ],
+    "photo": [
+      "a real photograph of a dog",
+      "a real photograph of an elephant",
+      "a real photograph of a giraffe",
+      "a real photograph of a guitar",
+      "a real photograph of a horse",
+      "a real photograph of a house",
+      "a real photograph of a person"
+    ]
+  },
+  "seconds": 2.5704024260048755,
+  "count": 63,
+  "groups": {
+    "0.25": {
+      "n": 21,
+      "clip_agree": 1,
+      "style_preference": 0,
+      "mean_style_score": -0.052714389704522635,
+      "mean_margin": 0.0606795677116939,
+      "predicted_counts": {
+        "dog": 3,
+        "elephant": 3,
+        "giraffe": 3,
+        "guitar": 3,
+        "horse": 3,
+        "house": 3,
+        "person": 3
+      }
+    },
+    "0.25/dog": {
+      "n": 3,
+      "clip_agree": 1,
+      "style_preference": 0,
+      "mean_style_score": -0.05285119513670603,
+      "mean_margin": 0.049000377456347145,
+      "predicted_counts": {
+        "dog": 3
+      }
+    },
+    "0.25/elephant": {
+      "n": 3,
+      "clip_agree": 1,
+      "style_preference": 0,
+      "mean_style_score": -0.08032281200091045,
+      "mean_margin": 0.05386789639790853,
+      "predicted_counts": {
+        "elephant": 3
+      }
+    },
+    "0.25/giraffe": {
+      "n": 3,
+      "clip_agree": 1,
+      "style_preference": 0,
+      "mean_style_score": -0.05124712983767191,
+      "mean_margin": 0.06877933939297994,
+      "predicted_counts": {
+        "giraffe": 3
+      }
+    },
+    "0.25/guitar": {
+      "n": 3,
+      "clip_agree": 1,
+      "style_preference": 0,
+      "mean_style_score": -0.026997943719228108,
+      "mean_margin": 0.08418414990107219,
+      "predicted_counts": {
+        "guitar": 3
+      }
+    },
+    "0.25/horse": {
+      "n": 3,
+      "clip_agree": 1,
+      "style_preference": 0,
+      "mean_style_score": -0.05389159917831421,
+      "mean_margin": 0.05704572796821594,
+      "predicted_counts": {
+        "horse": 3
+      }
+    },
+    "0.25/house": {
+      "n": 3,
+      "clip_agree": 1,
+      "style_preference": 0,
+      "mean_style_score": -0.052081351478894554,
+      "mean_margin": 0.0714395393927892,
+      "predicted_counts": {
+        "house": 3
+      }
+    },
+    "0.25/person": {
+      "n": 3,
+      "clip_agree": 1,
+      "style_preference": 0,
+      "mean_style_score": -0.051608696579933167,
+      "mean_margin": 0.04043994347254435,
+      "predicted_counts": {
+        "person": 3
+      }
+    },
+    "0.45": {
+      "n": 21,
+      "clip_agree": 0.9523809523809523,
+      "style_preference": 0.09523809523809523,
+      "mean_style_score": -0.03936730467137836,
+      "mean_margin": 0.04954456786314646,
+      "predicted_counts": {
+        "dog": 3,
+        "elephant": 3,
+        "giraffe": 2,
+        "horse": 4,
+        "guitar": 3,
+        "house": 3,
+        "person": 3
+      }
+    },
+    "0.45/dog": {
+      "n": 3,
+      "clip_agree": 1,
+      "style_preference": 0,
+      "mean_style_score": -0.04465734461943308,
+      "mean_margin": 0.03377696871757507,
+      "predicted_counts": {
+        "dog": 3
+      }
+    },
+    "0.45/elephant": {
+      "n": 3,
+      "clip_agree": 1,
+      "style_preference": 0,
+      "mean_style_score": -0.04500210781892141,
+      "mean_margin": 0.054285794496536255,
+      "predicted_counts": {
+        "elephant": 3
+      }
+    },
+    "0.45/giraffe": {
+      "n": 3,
+      "clip_agree": 0.6666666666666666,
+      "style_preference": 0,
+      "mean_style_score": -0.052157700061798096,
+      "mean_margin": 0.025955071051915485,
+      "predicted_counts": {
+        "giraffe": 2,
+        "horse": 1
+      }
+    },
+    "0.45/guitar": {
+      "n": 3,
+      "clip_agree": 1,
+      "style_preference": 0.6666666666666666,
+      "mean_style_score": 0.009927143653233847,
+      "mean_margin": 0.06192604204018911,
+      "predicted_counts": {
+        "guitar": 3
+      }
+    },
+    "0.45/horse": {
+      "n": 3,
+      "clip_agree": 1,
+      "style_preference": 0,
+      "mean_style_score": -0.05632619063059489,
+      "mean_margin": 0.054291412234306335,
+      "predicted_counts": {
+        "horse": 3
+      }
+    },
+    "0.45/house": {
+      "n": 3,
+      "clip_agree": 1,
+      "style_preference": 0,
+      "mean_style_score": -0.036093915502230324,
+      "mean_margin": 0.0719210257132848,
+      "predicted_counts": {
+        "house": 3
+      }
+    },
+    "0.45/person": {
+      "n": 3,
+      "clip_agree": 1,
+      "style_preference": 0,
+      "mean_style_score": -0.05126101771990458,
+      "mean_margin": 0.04465566078821818,
+      "predicted_counts": {
+        "person": 3
+      }
+    },
+    "0.65": {
+      "n": 21,
+      "clip_agree": 0.6666666666666666,
+      "style_preference": 0.23809523809523808,
+      "mean_style_score": -0.017268427780696323,
+      "mean_margin": 0.03068839865071433,
+      "predicted_counts": {
+        "house": 6,
+        "person": 5,
+        "dog": 1,
+        "elephant": 3,
+        "horse": 4,
+        "guitar": 2
+      }
+    },
+    "0.65/dog": {
+      "n": 3,
+      "clip_agree": 0.3333333333333333,
+      "style_preference": 0,
+      "mean_style_score": -0.026317934195200603,
+      "mean_margin": -0.009194855888684591,
+      "predicted_counts": {
+        "house": 1,
+        "person": 1,
+        "dog": 1
+      }
+    },
+    "0.65/elephant": {
+      "n": 3,
+      "clip_agree": 0.6666666666666666,
+      "style_preference": 0,
+      "mean_style_score": -0.024296815196673077,
+      "mean_margin": 0.038811455170313515,
+      "predicted_counts": {
+        "elephant": 2,
+        "house": 1
+      }
+    },
+    "0.65/giraffe": {
+      "n": 3,
+      "clip_agree": 0,
+      "style_preference": 0,
+      "mean_style_score": -0.027689193685849506,
+      "mean_margin": -0.04029513895511627,
+      "predicted_counts": {
+        "elephant": 1,
+        "house": 1,
+        "horse": 1
+      }
+    },
+    "0.65/guitar": {
+      "n": 3,
+      "clip_agree": 0.6666666666666666,
+      "style_preference": 0.6666666666666666,
+      "mean_style_score": 0.02793857951958974,
+      "mean_margin": 0.05337930719057719,
+      "predicted_counts": {
+        "guitar": 2,
+        "person": 1
+      }
+    },
+    "0.65/horse": {
+      "n": 3,
+      "clip_agree": 1,
+      "style_preference": 0.3333333333333333,
+      "mean_style_score": -0.028169299165407818,
+      "mean_margin": 0.04790312051773071,
+      "predicted_counts": {
+        "horse": 3
+      }
+    },
+    "0.65/house": {
+      "n": 3,
+      "clip_agree": 1,
+      "style_preference": 0.6666666666666666,
+      "mean_style_score": 0.008096019426981607,
+      "mean_margin": 0.07388693590958913,
+      "predicted_counts": {
+        "house": 3
+      }
+    },
+    "0.65/person": {
+      "n": 3,
+      "clip_agree": 1,
+      "style_preference": 0,
+      "mean_style_score": -0.050440351168314614,
+      "mean_margin": 0.050327966610590615,
+      "predicted_counts": {
+        "person": 3
+      }
+    }
+  }
+}

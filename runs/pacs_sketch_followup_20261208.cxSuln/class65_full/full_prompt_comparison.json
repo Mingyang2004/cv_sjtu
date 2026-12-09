@@ -1,0 +1,90 @@
+{
+  "all": {
+    "count": 1503,
+    "old_agree": 959,
+    "new_agree": 1500,
+    "gained_agreement": 541,
+    "lost_agreement": 0,
+    "old_sketch_preference": 543,
+    "new_sketch_preference": 659,
+    "old_mean_style": -0.009025146345733724,
+    "new_mean_style": -0.005812948176802116
+  },
+  "dog": {
+    "count": 169,
+    "old_agree": 59,
+    "new_agree": 169,
+    "gained_agreement": 110,
+    "lost_agreement": 0,
+    "old_sketch_preference": 55,
+    "new_sketch_preference": 79,
+    "old_mean_style": -0.010926440181816823,
+    "new_mean_style": -0.00415451119284658
+  },
+  "elephant": {
+    "count": 182,
+    "old_agree": 67,
+    "new_agree": 182,
+    "gained_agreement": 115,
+    "lost_agreement": 0,
+    "old_sketch_preference": 52,
+    "new_sketch_preference": 53,
+    "old_mean_style": -0.012304477148003631,
+    "new_mean_style": -0.014512474638420148
+  },
+  "giraffe": {
+    "count": 171,
+    "old_agree": 24,
+    "new_agree": 169,
+    "gained_agreement": 145,
+    "lost_agreement": 0,
+    "old_sketch_preference": 38,
+    "new_sketch_preference": 78,
+    "old_mean_style": -0.018773784937217222,
+    "new_mean_style": -0.00787009717079631
+  },
+  "guitar": {
+    "count": 163,
+    "old_agree": 97,
+    "new_agree": 163,
+    "gained_agreement": 66,
+    "lost_agreement": 0,
+    "old_sketch_preference": 80,
+    "new_sketch_preference": 97,
+    "old_mean_style": 0.0046503303423981,
+    "new_mean_style": 0.008872340976094907
+  },
+  "horse": {
+    "count": 188,
+    "old_agree": 90,
+    "new_agree": 187,
+    "gained_agreement": 97,
+    "lost_agreement": 0,
+    "old_sketch_preference": 77,
+    "new_sketch_preference": 93,
+    "old_mean_style": -0.005013425973184565,
+    "new_mean_style": -0.002998402619615514
+  },
+  "house": {
+    "count": 249,
+    "old_agree": 241,
+    "new_agree": 249,
+    "gained_agreement": 8,
+    "lost_agreement": 0,
+    "old_sketch_preference": 138,
+    "new_sketch_preference": 126,
+    "old_mean_style": 0.000508688150878891,
+    "new_mean_style": -0.0013210872210651994
+  },
+  "person": {
+    "count": 381,
+    "old_agree": 381,
+    "new_agree": 381,
+    "gained_agreement": 0,
+    "lost_agreement": 0,
+    "old_sketch_preference": 103,
+    "new_sketch_preference": 133,
+    "old_mean_style": -0.016300886126328015,
+    "new_mean_style": -0.012076726735733312
+  }
+}

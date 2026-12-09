@@ -1,0 +1,17 @@
+{
+  "strength": 0.65,
+  "seed": 42,
+  "ratio": 0.13972055888223553,
+  "synthetic_quotas": {
+    "dog": 24,
+    "elephant": 25,
+    "giraffe": 24,
+    "guitar": 23,
+    "horse": 26,
+    "house": 35,
+    "person": 53
+  },
+  "real_count": 1293,
+  "selection": "C uniform from each class; D uniform from CLIP top-1 original-label agreement",
+  "reason": "The 0.65 pool has 24 CLIP-agreeing giraffes out of 171, so matched proportional quotas are feasible up to 14%."
+}

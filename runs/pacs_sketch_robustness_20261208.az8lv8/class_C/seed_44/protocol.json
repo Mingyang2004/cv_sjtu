@@ -1,0 +1,17 @@
+{
+  "group": "class_C",
+  "training_seed": 44,
+  "split_and_selection_seed": 42,
+  "augmentation": null,
+  "train_sha256": "7db6d029b6d0bb2d8c7c7b828b1b2290d6d7c03265b744a7bd5478497c835992",
+  "val_sha256": "001216e05d2c7f5dd1375f5ed7f3ef16d1146735deb9289e431d0d8d5b6bf2ee",
+  "synthetic_class_counts": {
+    "dog": 24,
+    "elephant": 25,
+    "giraffe": 24,
+    "guitar": 23,
+    "horse": 26,
+    "house": 35,
+    "person": 53
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "group": "A",
+  "training_seed": 43,
+  "split_and_selection_seed": 42,
+  "augmentation": null,
+  "train_sha256": "7776cfda4f5ff85f5980348e9b95d3141d7d6438247b72a1469a8dd48345ff42",
+  "val_sha256": "001216e05d2c7f5dd1375f5ed7f3ef16d1146735deb9289e431d0d8d5b6bf2ee",
+  "synthetic_class_counts": {}
+}

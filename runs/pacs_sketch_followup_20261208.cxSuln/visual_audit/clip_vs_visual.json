@@ -1,0 +1,23 @@
+{
+  "0.25": {
+    "n": 70,
+    "decisive": 70,
+    "clip_agrees_with_visual": 68,
+    "missed_drift": 0,
+    "discarded_recognizable": 2
+  },
+  "0.45": {
+    "n": 70,
+    "decisive": 67,
+    "clip_agrees_with_visual": 64,
+    "missed_drift": 0,
+    "discarded_recognizable": 3
+  },
+  "0.65": {
+    "n": 70,
+    "decisive": 67,
+    "clip_agrees_with_visual": 62,
+    "missed_drift": 1,
+    "discarded_recognizable": 4
+  }
+}

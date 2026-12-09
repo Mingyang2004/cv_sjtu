@@ -1,0 +1,16 @@
+{
+  "architecture": "resnet50",
+  "group": "E",
+  "training_seed": 43,
+  "data_seed": 42,
+  "augmentation": {
+    "brightness": 0.2,
+    "contrast": 0.2,
+    "saturation": 0.2,
+    "grayscale_p": 0.3
+  },
+  "train_sha256": "aadc2a3aebc72b0ca6daa2a4d564dcbad5b1ecdcdf3930bb6cf8274c095539a0",
+  "val_sha256": "001216e05d2c7f5dd1375f5ed7f3ef16d1146735deb9289e431d0d8d5b6bf2ee",
+  "synthetic_count": 210,
+  "selection_manifest": "runs/pacs_backbone_adaptive_20261209/adaptive_selection.csv"
+}

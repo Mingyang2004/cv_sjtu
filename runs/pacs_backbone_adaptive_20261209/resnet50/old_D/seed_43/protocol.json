@@ -1,0 +1,11 @@
+{
+  "architecture": "resnet50",
+  "group": "old_D",
+  "training_seed": 43,
+  "data_seed": 42,
+  "augmentation": null,
+  "train_sha256": "b3a25432d4df71e78b5140356ddaf06c9d5f290d9dcb5f3338735867bb92be4b",
+  "val_sha256": "001216e05d2c7f5dd1375f5ed7f3ef16d1146735deb9289e431d0d8d5b6bf2ee",
+  "synthetic_count": 210,
+  "selection_manifest": null
+}

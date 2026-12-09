@@ -1,0 +1,102 @@
+{
+  "dataset": "PACS Sketch",
+  "n": 3929,
+  "checkpoint": "runs/pacs_backbone_adaptive_20261209/resnet50/old_D/seed_43/best.pt",
+  "device": "cuda",
+  "best_epoch": 5,
+  "photo_val_top1": 1.0,
+  "top1": 0.3257826418936116,
+  "macro_f1": 0.19286178640122145,
+  "per_class_accuracy": {
+    "dog": 0.10621761658031088,
+    "elephant": 0.0,
+    "giraffe": 0.9349269588313412,
+    "guitar": 0.78125,
+    "horse": 0.023284313725490197,
+    "house": 0.0,
+    "person": 0.0
+  },
+  "predicted_counts": {
+    "dog": 207,
+    "elephant": 3,
+    "giraffe": 3028,
+    "guitar": 631,
+    "horse": 60,
+    "house": 0,
+    "person": 0
+  },
+  "classes": [
+    "dog",
+    "elephant",
+    "giraffe",
+    "guitar",
+    "horse",
+    "house",
+    "person"
+  ],
+  "confusion_matrix": [
+    [
+      82,
+      0,
+      641,
+      29,
+      20,
+      0,
+      0
+    ],
+    [
+      60,
+      0,
+      621,
+      47,
+      12,
+      0,
+      0
+    ],
+    [
+      5,
+      2,
+      704,
+      37,
+      5,
+      0,
+      0
+    ],
+    [
+      1,
+      0,
+      131,
+      475,
+      1,
+      0,
+      0
+    ],
+    [
+      13,
+      1,
+      758,
+      25,
+      19,
+      0,
+      0
+    ],
+    [
+      39,
+      0,
+      31,
+      8,
+      2,
+      0,
+      0
+    ],
+    [
+      7,
+      0,
+      142,
+      10,
+      1,
+      0,
+      0
+    ]
+  ]
+}

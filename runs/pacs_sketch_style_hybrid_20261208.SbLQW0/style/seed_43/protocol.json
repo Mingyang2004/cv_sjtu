@@ -1,0 +1,11 @@
+{
+  "group": "style",
+  "training_seed": 43,
+  "data_seed": 42,
+  "augmentations": null,
+  "synthetic_count": 210,
+  "train_sha256": "24220b18c7928143a232343acee0c06b640cf326a41b1833596e543b7f62ae54",
+  "val_sha256": "001216e05d2c7f5dd1375f5ed7f3ef16d1146735deb9289e431d0d8d5b6bf2ee",
+  "selection_manifest": "/data/smy/cv_sjtu/runs/pacs_sketch_robustness_20261208.az8lv8/style_selection.csv",
+  "one_to_one_replacement": false
+}

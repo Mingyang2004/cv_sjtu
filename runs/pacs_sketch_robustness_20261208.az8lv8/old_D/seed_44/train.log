@@ -1,0 +1,136 @@
+2026-12-08 17:44:23 | INFO    | ---- run started 2026-12-08T17:44:23 | pid 131756 | fresh run ----
+2026-12-08 17:44:23 | INFO    | device: cuda | amp: True
+2026-12-08 17:44:23 | INFO    | config snapshot: /data/smy/cv_sjtu/runs/pacs_sketch_robustness_20261208.az8lv8/old_D/seed_44/config.yaml
+2026-12-08 17:44:23 | INFO    | generated data mixed in: 1293 real + 210 generated = 1503 (ratio 0.14, root runs/pacs_sketch_followup_20261208.cxSuln/matched65_14pct/D_pool)
+2026-12-08 17:44:23 | INFO    | dataset pacs | 7 classes | train 1503 | val 167
+2026-12-08 17:44:23 | INFO    | local weights: res18/resnet18-f37072fd.pth | 100/102 tensors loaded, 2 missing, 2 skipped
+2026-12-08 17:44:23 | INFO    |   skipped (shape mismatch or unknown): fc.weight, fc.bias
+2026-12-08 17:44:23 | INFO    |   missing (kept at random init): fc.weight, fc.bias
+2026-12-08 17:44:23 | INFO    | model resnet18 | weights: res18/resnet18-f37072fd.pth | params 11180103 (trainable 11180103)
+2026-12-08 17:44:23 | INFO    | epoch 1/30 | head lr 0.005000 | backbone trainable
+2026-12-08 17:44:25 | INFO    | epoch 1 train | loss 0.8321 | top1 0.7221 | top5 0.9382
+2026-12-08 17:44:25 | INFO    | epoch 1 val   | loss 0.1059 | top1 0.9820 | top5 1.0000
+2026-12-08 17:44:26 | INFO    | new best top1 0.9820 (epoch 1) -> /data/smy/cv_sjtu/runs/pacs_sketch_robustness_20261208.az8lv8/old_D/seed_44/best.pt
+2026-12-08 17:44:26 | INFO    | worst classes:
+  giraffe: 0.9091
+  horse: 0.9091
+  dog: 0.9500
+  elephant: 1.0000
+  guitar: 1.0000
+  house: 1.0000
+  person: 1.0000
+2026-12-08 17:44:26 | INFO    | epoch 2/30 | head lr 0.010000 | backbone trainable
+2026-12-08 17:44:27 | INFO    | epoch 2 train | loss 0.1205 | top1 0.9667 | top5 1.0000
+2026-12-08 17:44:27 | INFO    | epoch 2 val   | loss 0.0445 | top1 0.9880 | top5 1.0000
+2026-12-08 17:44:28 | INFO    | new best top1 0.9880 (epoch 2) -> /data/smy/cv_sjtu/runs/pacs_sketch_robustness_20261208.az8lv8/old_D/seed_44/best.pt
+2026-12-08 17:44:28 | INFO    | worst classes:
+  horse: 0.9091
+  dog: 0.9500
+  elephant: 1.0000
+  giraffe: 1.0000
+  guitar: 1.0000
+  house: 1.0000
+  person: 1.0000
+2026-12-08 17:44:28 | INFO    | epoch 3/30 | head lr 0.009971 | backbone trainable
+2026-12-08 17:44:30 | INFO    | epoch 3 train | loss 0.0825 | top1 0.9810 | top5 1.0000
+2026-12-08 17:44:30 | INFO    | epoch 3 val   | loss 0.0621 | top1 0.9760 | top5 1.0000
+2026-12-08 17:44:31 | INFO    | epoch 4/30 | head lr 0.009883 | backbone trainable
+2026-12-08 17:44:32 | INFO    | epoch 4 train | loss 0.0512 | top1 0.9912 | top5 1.0000
+2026-12-08 17:44:32 | INFO    | epoch 4 val   | loss 0.0308 | top1 0.9880 | top5 1.0000
+2026-12-08 17:44:33 | INFO    | epoch 5/30 | head lr 0.009738 | backbone trainable
+2026-12-08 17:44:34 | INFO    | epoch 5 train | loss 0.0478 | top1 0.9912 | top5 1.0000
+2026-12-08 17:44:34 | INFO    | epoch 5 val   | loss 0.0247 | top1 0.9940 | top5 1.0000
+2026-12-08 17:44:35 | INFO    | new best top1 0.9940 (epoch 5) -> /data/smy/cv_sjtu/runs/pacs_sketch_robustness_20261208.az8lv8/old_D/seed_44/best.pt
+2026-12-08 17:44:35 | INFO    | worst classes:
+  horse: 0.9091
+  dog: 1.0000
+  elephant: 1.0000
+  giraffe: 1.0000
+  guitar: 1.0000
+  house: 1.0000
+  person: 1.0000
+2026-12-08 17:44:35 | INFO    | epoch 6/30 | head lr 0.009538 | backbone trainable
+2026-12-08 17:44:37 | INFO    | epoch 6 train | loss 0.0398 | top1 0.9912 | top5 1.0000
+2026-12-08 17:44:37 | INFO    | epoch 6 val   | loss 0.0269 | top1 1.0000 | top5 1.0000
+2026-12-08 17:44:38 | INFO    | new best top1 1.0000 (epoch 6) -> /data/smy/cv_sjtu/runs/pacs_sketch_robustness_20261208.az8lv8/old_D/seed_44/best.pt
+2026-12-08 17:44:38 | INFO    | worst classes:
+  elephant: 0.9500
+  dog: 1.0000
+  giraffe: 1.0000
+  guitar: 1.0000
+  horse: 1.0000
+  house: 1.0000
+  person: 1.0000
+2026-12-08 17:44:38 | INFO    | epoch 7/30 | head lr 0.009284 | backbone trainable
+2026-12-08 17:44:39 | INFO    | epoch 7 train | loss 0.0365 | top1 0.9898 | top5 1.0000
+2026-12-08 17:44:40 | INFO    | epoch 7 val   | loss 0.0312 | top1 0.9880 | top5 1.0000
+2026-12-08 17:44:40 | INFO    | epoch 8/30 | head lr 0.008980 | backbone trainable
+2026-12-08 17:44:42 | INFO    | epoch 8 train | loss 0.0259 | top1 0.9946 | top5 1.0000
+2026-12-08 17:44:42 | INFO    | epoch 8 val   | loss 0.0216 | top1 1.0000 | top5 1.0000
+2026-12-08 17:44:42 | INFO    | epoch 9/30 | head lr 0.008630 | backbone trainable
+2026-12-08 17:44:44 | INFO    | epoch 9 train | loss 0.0181 | top1 0.9966 | top5 1.0000
+2026-12-08 17:44:44 | INFO    | epoch 9 val   | loss 0.0182 | top1 1.0000 | top5 1.0000
+2026-12-08 17:44:44 | INFO    | epoch 10/30 | head lr 0.008237 | backbone trainable
+2026-12-08 17:44:46 | INFO    | epoch 10 train | loss 0.0168 | top1 0.9980 | top5 1.0000
+2026-12-08 17:44:46 | INFO    | epoch 10 val   | loss 0.0181 | top1 1.0000 | top5 1.0000
+2026-12-08 17:44:47 | INFO    | epoch 11/30 | head lr 0.007806 | backbone trainable
+2026-12-08 17:44:48 | INFO    | epoch 11 train | loss 0.0187 | top1 0.9959 | top5 1.0000
+2026-12-08 17:44:48 | INFO    | epoch 11 val   | loss 0.0209 | top1 1.0000 | top5 1.0000
+2026-12-08 17:44:49 | INFO    | epoch 12/30 | head lr 0.007342 | backbone trainable
+2026-12-08 17:44:50 | INFO    | epoch 12 train | loss 0.0140 | top1 0.9993 | top5 1.0000
+2026-12-08 17:44:50 | INFO    | epoch 12 val   | loss 0.0220 | top1 1.0000 | top5 1.0000
+2026-12-08 17:44:51 | INFO    | epoch 13/30 | head lr 0.006851 | backbone trainable
+2026-12-08 17:44:52 | INFO    | epoch 13 train | loss 0.0121 | top1 0.9993 | top5 1.0000
+2026-12-08 17:44:52 | INFO    | epoch 13 val   | loss 0.0184 | top1 1.0000 | top5 1.0000
+2026-12-08 17:44:53 | INFO    | epoch 14/30 | head lr 0.006338 | backbone trainable
+2026-12-08 17:44:54 | INFO    | epoch 14 train | loss 0.0111 | top1 0.9986 | top5 1.0000
+2026-12-08 17:44:54 | INFO    | epoch 14 val   | loss 0.0194 | top1 0.9940 | top5 1.0000
+2026-12-08 17:44:55 | INFO    | epoch 15/30 | head lr 0.005809 | backbone trainable
+2026-12-08 17:44:56 | INFO    | epoch 15 train | loss 0.0103 | top1 1.0000 | top5 1.0000
+2026-12-08 17:44:56 | INFO    | epoch 15 val   | loss 0.0196 | top1 0.9940 | top5 1.0000
+2026-12-08 17:44:57 | INFO    | epoch 16/30 | head lr 0.005271 | backbone trainable
+2026-12-08 17:44:58 | INFO    | epoch 16 train | loss 0.0086 | top1 0.9986 | top5 1.0000
+2026-12-08 17:44:58 | INFO    | epoch 16 val   | loss 0.0196 | top1 0.9940 | top5 1.0000
+2026-12-08 17:44:59 | INFO    | epoch 17/30 | head lr 0.004729 | backbone trainable
+2026-12-08 17:45:00 | INFO    | epoch 17 train | loss 0.0086 | top1 1.0000 | top5 1.0000
+2026-12-08 17:45:00 | INFO    | epoch 17 val   | loss 0.0161 | top1 1.0000 | top5 1.0000
+2026-12-08 17:45:01 | INFO    | epoch 18/30 | head lr 0.004191 | backbone trainable
+2026-12-08 17:45:02 | INFO    | epoch 18 train | loss 0.0117 | top1 0.9973 | top5 1.0000
+2026-12-08 17:45:03 | INFO    | epoch 18 val   | loss 0.0180 | top1 1.0000 | top5 1.0000
+2026-12-08 17:45:03 | INFO    | epoch 19/30 | head lr 0.003662 | backbone trainable
+2026-12-08 17:45:04 | INFO    | epoch 19 train | loss 0.0142 | top1 0.9973 | top5 1.0000
+2026-12-08 17:45:05 | INFO    | epoch 19 val   | loss 0.0168 | top1 1.0000 | top5 1.0000
+2026-12-08 17:45:05 | INFO    | epoch 20/30 | head lr 0.003149 | backbone trainable
+2026-12-08 17:45:06 | INFO    | epoch 20 train | loss 0.0137 | top1 0.9959 | top5 1.0000
+2026-12-08 17:45:07 | INFO    | epoch 20 val   | loss 0.0162 | top1 1.0000 | top5 1.0000
+2026-12-08 17:45:07 | INFO    | epoch 21/30 | head lr 0.002658 | backbone trainable
+2026-12-08 17:45:08 | INFO    | epoch 21 train | loss 0.0079 | top1 1.0000 | top5 1.0000
+2026-12-08 17:45:09 | INFO    | epoch 21 val   | loss 0.0159 | top1 1.0000 | top5 1.0000
+2026-12-08 17:45:09 | INFO    | epoch 22/30 | head lr 0.002194 | backbone trainable
+2026-12-08 17:45:11 | INFO    | epoch 22 train | loss 0.0082 | top1 0.9993 | top5 1.0000
+2026-12-08 17:45:11 | INFO    | epoch 22 val   | loss 0.0152 | top1 1.0000 | top5 1.0000
+2026-12-08 17:45:11 | INFO    | epoch 23/30 | head lr 0.001763 | backbone trainable
+2026-12-08 17:45:13 | INFO    | epoch 23 train | loss 0.0070 | top1 1.0000 | top5 1.0000
+2026-12-08 17:45:13 | INFO    | epoch 23 val   | loss 0.0150 | top1 1.0000 | top5 1.0000
+2026-12-08 17:45:14 | INFO    | epoch 24/30 | head lr 0.001370 | backbone trainable
+2026-12-08 17:45:15 | INFO    | epoch 24 train | loss 0.0077 | top1 1.0000 | top5 1.0000
+2026-12-08 17:45:15 | INFO    | epoch 24 val   | loss 0.0156 | top1 1.0000 | top5 1.0000
+2026-12-08 17:45:16 | INFO    | epoch 25/30 | head lr 0.001020 | backbone trainable
+2026-12-08 17:45:17 | INFO    | epoch 25 train | loss 0.0070 | top1 1.0000 | top5 1.0000
+2026-12-08 17:45:17 | INFO    | epoch 25 val   | loss 0.0155 | top1 1.0000 | top5 1.0000
+2026-12-08 17:45:18 | INFO    | epoch 26/30 | head lr 0.000716 | backbone trainable
+2026-12-08 17:45:19 | INFO    | epoch 26 train | loss 0.0087 | top1 0.9986 | top5 1.0000
+2026-12-08 17:45:19 | INFO    | epoch 26 val   | loss 0.0163 | top1 1.0000 | top5 1.0000
+2026-12-08 17:45:20 | INFO    | epoch 27/30 | head lr 0.000462 | backbone trainable
+2026-12-08 17:45:21 | INFO    | epoch 27 train | loss 0.0060 | top1 0.9993 | top5 1.0000
+2026-12-08 17:45:21 | INFO    | epoch 27 val   | loss 0.0169 | top1 1.0000 | top5 1.0000
+2026-12-08 17:45:22 | INFO    | epoch 28/30 | head lr 0.000262 | backbone trainable
+2026-12-08 17:45:23 | INFO    | epoch 28 train | loss 0.0078 | top1 1.0000 | top5 1.0000
+2026-12-08 17:45:23 | INFO    | epoch 28 val   | loss 0.0163 | top1 1.0000 | top5 1.0000
+2026-12-08 17:45:24 | INFO    | epoch 29/30 | head lr 0.000117 | backbone trainable
+2026-12-08 17:45:25 | INFO    | epoch 29 train | loss 0.0093 | top1 0.9986 | top5 1.0000
+2026-12-08 17:45:25 | INFO    | epoch 29 val   | loss 0.0156 | top1 1.0000 | top5 1.0000
+2026-12-08 17:45:26 | INFO    | epoch 30/30 | head lr 0.000029 | backbone trainable
+2026-12-08 17:45:27 | INFO    | epoch 30 train | loss 0.0074 | top1 0.9993 | top5 1.0000
+2026-12-08 17:45:27 | INFO    | epoch 30 val   | loss 0.0163 | top1 1.0000 | top5 1.0000
+2026-12-08 17:45:28 | INFO    | done in 1m04s | best top1 1.0000 (epoch 6)

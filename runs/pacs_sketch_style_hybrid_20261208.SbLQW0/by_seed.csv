@@ -1,0 +1,13 @@
+﻿group,seed,new_run,top1_pct,macro_f1_pct,validation_top1_pct,best_epoch,train_time,checkpoint
+class_C,42,0,30.923899210995167,18.24065832944179,99.40119760479041,5,1m10s,runs/pacs_sketch_followup_20261208.cxSuln/class65_full/matched_C/best.pt
+class_C,43,0,29.625858997200304,15.066389455402454,100.0,3,1m04s,runs/pacs_sketch_robustness_20261208.az8lv8/class_C/seed_43/best.pt
+class_C,44,0,27.64062102316111,15.79452806935506,100.0,5,1m03s,runs/pacs_sketch_robustness_20261208.az8lv8/class_C/seed_44/best.pt
+style,42,0,31.458386357851868,23.20604121838503,100.0,9,1m05s,runs/pacs_sketch_robustness_20261208.az8lv8/style/seed_42/best.pt
+style,43,1,29.651310766098245,15.91743911809777,100.0,3,1m03s,runs/pacs_sketch_style_hybrid_20261208.SbLQW0/style/seed_43/best.pt
+style,44,1,28.175108170017815,18.665364364321402,100.0,9,1m05s,runs/pacs_sketch_style_hybrid_20261208.SbLQW0/style/seed_44/best.pt
+B,42,0,30.36396029524052,20.295677455859586,100.0,9,1m05s,runs/pacs_sketch_robustness_20261208.az8lv8/B/seed_42/best.pt
+B,43,0,29.294986001527107,19.4201440284429,100.0,21,0m59s,runs/pacs_sketch_robustness_20261208.az8lv8/B/seed_43/best.pt
+B,44,0,28.27691524560957,15.469551520457228,100.0,24,1m04s,runs/pacs_sketch_robustness_20261208.az8lv8/B/seed_44/best.pt
+B_style,42,1,31.71290404683125,25.682853256842105,100.0,9,1m09s,runs/pacs_sketch_style_hybrid_20261208.SbLQW0/B_style/seed_42/best.pt
+B_style,43,1,29.880376686179687,20.72971016315708,99.40119760479041,3,1m09s,runs/pacs_sketch_style_hybrid_20261208.SbLQW0/B_style/seed_43/best.pt
+B_style,44,1,28.302367014507507,17.318589533947623,99.40119760479041,3,1m09s,runs/pacs_sketch_style_hybrid_20261208.SbLQW0/B_style/seed_44/best.pt

@@ -1,0 +1,31 @@
+{
+  "independent_review": {
+    "verdict": "WARN",
+    "checks": {
+      "source_hash_match": "pass",
+      "information_fidelity": "pass",
+      "structure": "warn",
+      "math_code_tables": "pass",
+      "callouts": "not_applicable",
+      "link_destinations": "pass",
+      "embedded_figures": "pass",
+      "safety_escaping": "pass",
+      "placeholder_leak": "pass"
+    },
+    "blocking_issues": [],
+    "warnings": [
+      {
+        "severity": "warn",
+        "issue": "The renderer added a generated counter to numbered top-level contents labels.",
+        "suggested_fix": "Suppress the generated top-level contents counter."
+      }
+    ],
+    "summary": "All 66 content blocks, 12 tables, 286 table cells, one code block, 31 source links, 10 TOC anchors, and three embedded PNGs passed comparison."
+  },
+  "after_fix": {
+    "remaining_blocking_issues": 0,
+    "remaining_warnings": 0,
+    "change": "Suppressed the generated TOC counter and omitted the generated out-of-project footer link. The Markdown and all data are unchanged.",
+    "verification": "Rechecked Markdown and HTML table equivalence, source hash, every anchor and file link, embedded PNG bytes, unique checkpoint count, and zero-recall records."
+  }
+}

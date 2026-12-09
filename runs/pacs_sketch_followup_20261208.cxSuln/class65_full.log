@@ -1,0 +1,28 @@
+2026-12-08T16:48:48+08:00 full_generation
+Loading pipeline components...:   0%|          | 0/5 [00:00<?, ?it/s]Loading pipeline components...:  60%|██████    | 3/5 [00:00<00:00, 24.72it/s]Loading pipeline components...: 100%|██████████| 5/5 [00:00<00:00, 12.13it/s]
+generation ready 1503 NVIDIA RTX A6000
+class 8/1503 (5.6s)
+class 88/1503 (60.1s)
+class 168/1503 (115.8s)
+class 248/1503 (171.3s)
+class 328/1503 (227.0s)
+class 408/1503 (282.5s)
+class 488/1503 (338.0s)
+class 568/1503 (393.0s)
+class 648/1503 (448.4s)
+class 728/1503 (504.0s)
+class 808/1503 (559.6s)
+class 888/1503 (615.4s)
+class 968/1503 (670.8s)
+class 1048/1503 (726.3s)
+class 1128/1503 (781.7s)
+class 1208/1503 (837.5s)
+class 1288/1503 (893.3s)
+class 1368/1503 (949.0s)
+class 1448/1503 (1004.8s)
+class 1503/1503 (1043.2s)
+generation completed 1503
+2026-12-08T17:06:15+08:00 matched_training_and_cpu_scoring
+Prompt pair: exactly the same 210 synthetic source IDs and 1293 real paths
+runs/pacs_sketch_followup_20261208.cxSuln/class65_full/matched_C/sketch_eval.json Sketch Top-1 30.9239 Macro-F1 18.2407
+2026-12-08T17:07:31+08:00 class65_finished

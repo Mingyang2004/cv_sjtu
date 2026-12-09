@@ -1,0 +1,12 @@
+verified exact reuse of the style training set and 210 one-to-one replacements of B
+2026-12-08T18:01:35+08:00 starting style seed=43
+runs/pacs_sketch_style_hybrid_20261208.SbLQW0/style/seed_43/sketch_eval.json Sketch Top-1 29.6513 Macro-F1 15.9174
+2026-12-08T18:02:44+08:00 starting style seed=44
+runs/pacs_sketch_style_hybrid_20261208.SbLQW0/style/seed_44/sketch_eval.json Sketch Top-1 28.1751 Macro-F1 18.6654
+2026-12-08T18:03:54+08:00 starting B_style seed=42
+runs/pacs_sketch_style_hybrid_20261208.SbLQW0/B_style/seed_42/sketch_eval.json Sketch Top-1 31.7129 Macro-F1 25.6829
+2026-12-08T18:05:09+08:00 starting B_style seed=43
+runs/pacs_sketch_style_hybrid_20261208.SbLQW0/B_style/seed_43/sketch_eval.json Sketch Top-1 29.8804 Macro-F1 20.7297
+2026-12-08T18:06:24+08:00 starting B_style seed=44
+runs/pacs_sketch_style_hybrid_20261208.SbLQW0/B_style/seed_44/sketch_eval.json Sketch Top-1 28.3024 Macro-F1 17.3186
+2026-12-08T18:07:38+08:00 all complete

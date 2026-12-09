@@ -1,0 +1,14 @@
+{
+  "style": {
+    "train_sha256": "24220b18c7928143a232343acee0c06b640cf326a41b1833596e543b7f62ae54",
+    "val_sha256": "001216e05d2c7f5dd1375f5ed7f3ef16d1146735deb9289e431d0d8d5b6bf2ee"
+  },
+  "B": {
+    "train_sha256": "7776cfda4f5ff85f5980348e9b95d3141d7d6438247b72a1469a8dd48345ff42",
+    "val_sha256": "001216e05d2c7f5dd1375f5ed7f3ef16d1146735deb9289e431d0d8d5b6bf2ee"
+  },
+  "B_style": {
+    "train_sha256": "de9ed7399444053f09e8a8df960d97b5c490d13c74b14ae8d55c7b5df44d7ac3",
+    "val_sha256": "001216e05d2c7f5dd1375f5ed7f3ef16d1146735deb9289e431d0d8d5b6bf2ee"
+  }
+}

@@ -1,0 +1,124 @@
+{
+  "device": "cpu",
+  "weights": "/home/ubuntu/.cache/clip/ViT-B-32.pt",
+  "manifest": "runs/pacs_backbone_adaptive_20261209/strength_0.25/class/manifest.csv",
+  "text_prompts": {
+    "semantic": [
+      "an image depicting a dog",
+      "an image depicting an elephant",
+      "an image depicting a giraffe",
+      "an image depicting a guitar",
+      "an image depicting a horse",
+      "an image depicting a house",
+      "an image depicting a person"
+    ],
+    "sketch": [
+      "a sparse black ink outline drawing of a dog on a blank white background",
+      "a sparse black ink outline drawing of an elephant on a blank white background",
+      "a sparse black ink outline drawing of a giraffe on a blank white background",
+      "a sparse black ink outline drawing of a guitar on a blank white background",
+      "a sparse black ink outline drawing of a horse on a blank white background",
+      "a sparse black ink outline drawing of a house on a blank white background",
+      "a sparse black ink outline drawing of a person on a blank white background"
+    ],
+    "photo": [
+      "a real photograph of a dog",
+      "a real photograph of an elephant",
+      "a real photograph of a giraffe",
+      "a real photograph of a guitar",
+      "a real photograph of a horse",
+      "a real photograph of a house",
+      "a real photograph of a person"
+    ]
+  },
+  "seconds": 7.871975153975654,
+  "count": 210,
+  "groups": {
+    "0.25": {
+      "n": 210,
+      "clip_agree": 1,
+      "style_preference": 0.07142857142857142,
+      "mean_style_score": -0.040240544222650075,
+      "mean_margin": 0.059247090632007234,
+      "predicted_counts": {
+        "dog": 24,
+        "elephant": 25,
+        "giraffe": 24,
+        "guitar": 23,
+        "horse": 26,
+        "house": 35,
+        "person": 53
+      }
+    },
+    "0.25/dog": {
+      "n": 24,
+      "clip_agree": 1,
+      "style_preference": 0.125,
+      "mean_style_score": -0.029919687037666638,
+      "mean_margin": 0.04868889351685842,
+      "predicted_counts": {
+        "dog": 24
+      }
+    },
+    "0.25/elephant": {
+      "n": 25,
+      "clip_agree": 1,
+      "style_preference": 0,
+      "mean_style_score": -0.058792240619659424,
+      "mean_margin": 0.060046204924583436,
+      "predicted_counts": {
+        "elephant": 25
+      }
+    },
+    "0.25/giraffe": {
+      "n": 24,
+      "clip_agree": 1,
+      "style_preference": 0,
+      "mean_style_score": -0.038527404268582664,
+      "mean_margin": 0.07559900792936484,
+      "predicted_counts": {
+        "giraffe": 24
+      }
+    },
+    "0.25/guitar": {
+      "n": 23,
+      "clip_agree": 1,
+      "style_preference": 0.4782608695652174,
+      "mean_style_score": 0.0002677466558373493,
+      "mean_margin": 0.07795273998509282,
+      "predicted_counts": {
+        "guitar": 23
+      }
+    },
+    "0.25/horse": {
+      "n": 26,
+      "clip_agree": 1,
+      "style_preference": 0.038461538461538464,
+      "mean_style_score": -0.040659839717241436,
+      "mean_margin": 0.05447606685069891,
+      "predicted_counts": {
+        "horse": 26
+      }
+    },
+    "0.25/house": {
+      "n": 35,
+      "clip_agree": 1,
+      "style_preference": 0,
+      "mean_style_score": -0.05492119320801326,
+      "mean_margin": 0.06842229579176222,
+      "predicted_counts": {
+        "house": 35
+      }
+    },
+    "0.25/person": {
+      "n": 53,
+      "clip_agree": 1,
+      "style_preference": 0,
+      "mean_style_score": -0.04461771052963329,
+      "mean_margin": 0.04441043706435078,
+      "predicted_counts": {
+        "person": 53
+      }
+    }
+  }
+}
